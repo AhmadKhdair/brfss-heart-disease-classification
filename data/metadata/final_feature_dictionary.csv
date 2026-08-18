@@ -1,0 +1,38 @@
+variable,description,role
+SEXVAR,Sex of respondent,primary candidate
+GENHLTH,General health,primary candidate
+PHYSHLTH,Number of days physical health not good,primary candidate
+MENTHLTH,Number of days mental health not good,primary candidate
+PRIMINSR,Primary source of health insurance,primary candidate
+PERSDOC3,Have personal health care provider,primary candidate
+MEDCOST1,Could not afford to see doctor,primary candidate
+CHECKUP1,Length of time since last routine checkup,primary candidate
+EXERANY2,Exercise in past 30 days,primary candidate
+BPHIGH6,Ever told blood pressure high,primary candidate
+CHOLCHK3,How long since cholesterol checked,primary candidate
+TOLDHI3,Ever told cholesterol is high,primary candidate
+CVDSTRK3,Ever diagnosed with a stroke,sensitivity candidate
+ASTHMA3,Ever told had asthma,sensitivity candidate
+CHCCOPD3,"Ever told had COPD, emphysema, or chronic bronchitis",primary candidate
+ADDEPEV3,Ever told had a depressive disorder,sensitivity candidate
+CHCKDNY2,Ever told you have kidney disease,primary candidate
+DIABETE4,Ever told you had diabetes,primary candidate
+HAVARTH5,Told have arthritis,sensitivity candidate
+MARITAL,Marital status,primary candidate
+EMPLOY1,Employment status,primary candidate
+DIFFWALK,Difficulty walking or climbing stairs,sensitivity candidate
+_RFCHOL3,High cholesterol calculated variable,alternative representation
+_RACEGR3,Computed five-level race/ethnicity category,primary candidate
+_AGEG5YR,Reported age in five-year age categories,primary candidate
+_AGE80,Imputed age value collapsed above 80,alternative representation
+_BMI5,Computed body mass index,primary candidate
+_BMI5CAT,Computed body mass index categories,alternative representation
+_EDUCAG,Computed level of education completed,primary candidate
+_INCOMG1,Computed income categories,primary candidate
+_SMOKER3,Computed smoking status,primary candidate
+DRNKANY5,Any alcoholic beverages in past 30 days,primary candidate
+_RFBING5,Binge drinking calculated variable,primary candidate
+_RFDRHV7,Heavy alcohol consumption calculated variable,primary candidate
+_FRTLT1A,Consume fruit one or more times per day,primary candidate
+_VEGLT1A,Consume vegetables one or more times per day,primary candidate
+HeartDisease,Binary target derived from _MICHD: reported MI and/or coronary heart disease history,target

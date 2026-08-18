@@ -1,0 +1,7 @@
+metric,value
+Accuracy,0.876066
+Precision,0.333123
+Recall,0.521868
+F1,0.406662
+ROC-AUC,0.858176
+PR-AUC,0.365455

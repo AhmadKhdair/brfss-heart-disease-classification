@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.XPT
+*.xpt
+data/raw/
+.DS_Store
